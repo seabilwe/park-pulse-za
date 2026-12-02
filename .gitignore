@@ -1,0 +1,10 @@
+data/raw/
+data/inputs/
+data/tmp/
+data/*.log
+runs/*/tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/outputs/*.gpkg

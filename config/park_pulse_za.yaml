@@ -1,0 +1,48 @@
+# PARK-PULSE ZA: every assumption in one place.
+model: PARK-PULSE ZA
+scenario_id: za-parks-v01
+study_area: South Africa, terrestrial protected areas and biosphere reserves
+
+# Equal-area projection for areas and buffers (Albers, South Africa)
+crs_equal_area: "+proj=aea +lat_0=0 +lon_0=25 +lat_1=-24 +lat_2=-33 +datum=WGS84 +units=m +no_defs"
+
+units:
+  sapad: data/raw/sapad/SAPAD_OR_2026_Q2.shp      # DFFE, 2026 Q2
+  sacad: data/raw/sacad/SACAD_OR_2026_Q2.shp      # DFFE, 2026 Q2 (biosphere reserves)
+  # Marine areas are out of scope; World Heritage Sites overlay other protected
+  # areas and would double count them.
+  exclude_site_types: [Marine Protected Area, World Heritage Site]
+  # Mainland window (west, south, east, north); drops the sub-Antarctic Prince Edward Islands
+  bbox: [16.0, -35.2, 33.2, -21.8]
+  ring_km: 10          # zone of influence around each unit
+  small_km2: 10        # units below this are flagged: coarse climate grids describe their region, not the site
+
+inputs:
+  pop: {2000: data/inputs/ghsl/pop_2000.tif, 2025: data/inputs/ghsl/pop_2025.tif}
+  built: {2000: data/inputs/ghsl/built_2000.tif, 2025: data/inputs/ghsl/built_2025.tif}
+  terraclimate_dir: data/inputs/terraclimate
+  worldclim_dir: data/inputs/worldclim
+
+climate:
+  observed_years: [1991, 2025]
+  trend_p: 0.05          # Mann-Kendall significance for "clear trend"
+  projection_period: 2041-2060
+  ssps: [ssp245, ssp585]
+  headline_ssp: ssp245   # used in the pressure score; ssp585 is reported alongside
+
+# Scores: each indicator is ranked among all units (0 = least, 1 = most in
+# South Africa); the ranks in a group are averaged and that average is ranked
+# again. A group score of 0.67 or more therefore means the unit is in the top
+# third nationally. Scores compare reserves with each other; they are not
+# absolute measures of harm.
+scores:
+  dependence: [people_inside_2025, people_ring_2025, people_per_km2_park]
+  human: [built_share_ring_2025, built_growth_ring_pct, pop_growth_ring_pct, built_share_inside_2025]
+  climate: [tmax_trend_c_decade, def_trend_mm_decade, warming_2050_c, drying_2050_pct]
+  high: 0.67             # a group score at or above this counts as "high"
+
+types:
+  both: "People and climate"
+  human: "Mainly people"
+  climate: "Mainly climate"
+  lower: "Lower pressure"
