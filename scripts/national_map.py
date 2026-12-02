@@ -23,7 +23,8 @@ def main(out=os.path.join(ROOT, "docs", "national_pressure_types.png")):
     nb = gpd.read_file(os.path.join(ROOT, "data", "inputs", "boundaries", "neighbours.gpkg")).to_crs(ALBERS)
     pa = g[g.kind == "protected_area"].sort_values("area_km2", ascending=False)
     br = g[g.kind == "biosphere_reserve"]
-    fig, ax = plt.subplots(figsize=(11, 8.6), dpi=150)
+    fig = plt.figure(figsize=(13, 8.6), dpi=150)
+    ax = fig.add_axes([0.02, 0.07, 0.74, 0.82])
     fig.patch.set_facecolor(PAPER)
     ax.set_facecolor(PAPER)
     nb.plot(ax=ax, color="#ECEEE4", edgecolor="#D6DACB", linewidth=0.4)
@@ -40,8 +41,9 @@ def main(out=os.path.join(ROOT, "docs", "national_pressure_types.png")):
     counts = pa.pressure_type.value_counts()
     handles = [Patch(facecolor=c, edgecolor=c, label=f"{t} ({counts.get(t, 0):,})") for t, c in COL.items()]
     handles.append(plt.Line2D([], [], color=INK, linestyle=(0, (3, 2)), label="Biosphere reserve"))
-    leg = ax.legend(handles=handles, loc="lower right", frameon=False, fontsize=10, title="Main source of pressure",
-                    title_fontsize=10.5)
+    # legend sits in its own column to the right of the map, clear of every layer
+    leg = fig.legend(handles=handles, loc="lower left", bbox_to_anchor=(0.77, 0.12), frameon=False,
+                     fontsize=10, title="Main source of pressure", title_fontsize=10.5)
     leg._legend_box.align = "left"
     fig.text(0.04, 0.95, "Where South Africa's protected areas are under pressure, and from what",
              fontsize=16, color=INK, family="serif")
