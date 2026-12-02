@@ -8,3 +8,5 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 data/outputs/*.gpkg
+web/pilots/
+web/units.geojson

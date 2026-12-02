@@ -1,0 +1,724 @@
+{
+ "slug": "magaliesberg",
+ "name": "Magaliesberg Biosphere Reserve",
+ "uid": "BR-555570971",
+ "area_km2": 3576.817950669489,
+ "water_km2": [
+  {
+   "year": 1990,
+   "inside": 21.2328,
+   "ring": 5.1624
+  },
+  {
+   "year": 1991,
+   "inside": 20.4588,
+   "ring": 5.698799999999999
+  },
+  {
+   "year": 1992,
+   "inside": 11.606399999999999,
+   "ring": 4.1508
+  },
+  {
+   "year": 1993,
+   "inside": 10.825199999999999,
+   "ring": 4.6944
+  },
+  {
+   "year": 1994,
+   "inside": 17.9244,
+   "ring": 4.8312
+  },
+  {
+   "year": 1995,
+   "inside": 17.4168,
+   "ring": 4.5756
+  },
+  {
+   "year": 1996,
+   "inside": 24.098399999999998,
+   "ring": 6.2387999999999995
+  },
+  {
+   "year": 1997,
+   "inside": 24.5592,
+   "ring": 6.3431999999999995
+  },
+  {
+   "year": 1998,
+   "inside": 23.6988,
+   "ring": 5.8068
+  },
+  {
+   "year": 1999,
+   "inside": 22.5396,
+   "ring": 5.2524
+  },
+  {
+   "year": 2000,
+   "inside": 24.642,
+   "ring": 6.1236
+  },
+  {
+   "year": 2001,
+   "inside": 24.2136,
+   "ring": 5.7924
+  },
+  {
+   "year": 2002,
+   "inside": 23.5152,
+   "ring": 5.724
+  },
+  {
+   "year": 2003,
+   "inside": 21.3588,
+   "ring": 5.3351999999999995
+  },
+  {
+   "year": 2004,
+   "inside": 21.4524,
+   "ring": 6.138
+  },
+  {
+   "year": 2005,
+   "inside": 21.2004,
+   "ring": 5.4144
+  },
+  {
+   "year": 2006,
+   "inside": 23.184,
+   "ring": 6.3252
+  },
+  {
+   "year": 2007,
+   "inside": 22.6008,
+   "ring": 5.4323999999999995
+  },
+  {
+   "year": 2008,
+   "inside": 23.173199999999998,
+   "ring": 6.1956
+  },
+  {
+   "year": 2009,
+   "inside": 23.3784,
+   "ring": 6.3864
+  },
+  {
+   "year": 2010,
+   "inside": 23.900399999999998,
+   "ring": 6.606
+  },
+  {
+   "year": 2011,
+   "inside": 24.3648,
+   "ring": 6.706799999999999
+  },
+  {
+   "year": 2012,
+   "inside": 23.601599999999998,
+   "ring": 5.9148
+  },
+  {
+   "year": 2013,
+   "inside": 23.2452,
+   "ring": 5.4504
+  },
+  {
+   "year": 2014,
+   "inside": 24.368399999999998,
+   "ring": 6.0732
+  },
+  {
+   "year": 2015,
+   "inside": 22.953599999999998,
+   "ring": 5.0687999999999995
+  },
+  {
+   "year": 2016,
+   "inside": 22.1112,
+   "ring": 5.0976
+  },
+  {
+   "year": 2017,
+   "inside": 19.5444,
+   "ring": 5.5944
+  },
+  {
+   "year": 2018,
+   "inside": 19.6164,
+   "ring": 4.4064
+  },
+  {
+   "year": 2019,
+   "inside": 18.0792,
+   "ring": 4.4496
+  },
+  {
+   "year": 2020,
+   "inside": 22.3488,
+   "ring": 4.859999999999999
+  },
+  {
+   "year": 2021,
+   "inside": 22.4028,
+   "ring": 5.67
+  },
+  {
+   "year": 2022,
+   "inside": 22.338,
+   "ring": 6.2387999999999995
+  },
+  {
+   "year": 2023,
+   "inside": 23.7492,
+   "ring": 6.2928
+  },
+  {
+   "year": 2024,
+   "inside": 22.7016,
+   "ring": 4.8671999999999995
+  }
+ ],
+ "water_masked_km2": 38.5956,
+ "green_series": [
+  {
+   "year": 1990,
+   "inside": 22.605432510375977,
+   "inside_cover": 1.0,
+   "ring": 20.392114639282227,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1991,
+   "inside": 25.572729110717773,
+   "inside_cover": 1.0,
+   "ring": 23.475820541381836,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1992,
+   "inside": 15.650856971740723,
+   "inside_cover": 1.0,
+   "ring": 12.948369026184082,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1993,
+   "inside": 29.658950805664062,
+   "inside_cover": 0.999,
+   "ring": 27.49881362915039,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1994,
+   "inside": 15.09453296661377,
+   "inside_cover": 1.0,
+   "ring": 12.300475120544434,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1995,
+   "inside": 30.265304565429688,
+   "inside_cover": 1.0,
+   "ring": 25.384746551513672,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1996,
+   "inside": 28.0505313873291,
+   "inside_cover": 1.0,
+   "ring": 26.950109481811523,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1997,
+   "inside": 27.22380828857422,
+   "inside_cover": 1.0,
+   "ring": 26.402963638305664,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1998,
+   "inside": 27.049419403076172,
+   "inside_cover": 1.0,
+   "ring": 23.578502655029297,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1999,
+   "inside": 19.943925857543945,
+   "inside_cover": 0.998,
+   "ring": 18.530780792236328,
+   "ring_cover": 0.999
+  },
+  {
+   "year": 2000,
+   "inside": 29.187252044677734,
+   "inside_cover": 1.0,
+   "ring": 23.961837768554688,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2001,
+   "inside": 30.785423278808594,
+   "inside_cover": 1.0,
+   "ring": 26.643083572387695,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2002,
+   "inside": 19.033662796020508,
+   "inside_cover": 1.0,
+   "ring": 17.386571884155273,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2003,
+   "inside": 37.89362716674805,
+   "inside_cover": 1.0,
+   "ring": 34.39188003540039,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2004,
+   "inside": 23.84658432006836,
+   "inside_cover": 1.0,
+   "ring": 23.4135799407959,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2005,
+   "inside": 18.247812271118164,
+   "inside_cover": 1.0,
+   "ring": 16.554264068603516,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2006,
+   "inside": 20.853212356567383,
+   "inside_cover": 1.0,
+   "ring": 18.845659255981445,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2007,
+   "inside": 24.097848892211914,
+   "inside_cover": 1.0,
+   "ring": 21.115989685058594,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2008,
+   "inside": 38.92255783081055,
+   "inside_cover": 1.0,
+   "ring": 35.001949310302734,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2009,
+   "inside": 36.75153350830078,
+   "inside_cover": 1.0,
+   "ring": 33.50905990600586,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2010,
+   "inside": 25.408601760864258,
+   "inside_cover": 0.999,
+   "ring": 23.135799407958984,
+   "ring_cover": 0.998
+  },
+  {
+   "year": 2011,
+   "inside": 25.876707077026367,
+   "inside_cover": 0.997,
+   "ring": 23.783599853515625,
+   "ring_cover": 0.995
+  },
+  {
+   "year": 2012,
+   "inside": 31.22633934020996,
+   "inside_cover": 1.0,
+   "ring": 26.903915405273438,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2013,
+   "inside": 23.022911071777344,
+   "inside_cover": 1.0,
+   "ring": 20.05670928955078,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2014,
+   "inside": 26.626943588256836,
+   "inside_cover": 1.0,
+   "ring": 23.838041305541992,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2015,
+   "inside": 25.123207092285156,
+   "inside_cover": 1.0,
+   "ring": 21.86266326904297,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2016,
+   "inside": 31.001981735229492,
+   "inside_cover": 1.0,
+   "ring": 27.197092056274414,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2017,
+   "inside": 31.584901809692383,
+   "inside_cover": 1.0,
+   "ring": 29.071880340576172,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2018,
+   "inside": 26.611698150634766,
+   "inside_cover": 1.0,
+   "ring": 23.071950912475586,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2019,
+   "inside": 26.78403663635254,
+   "inside_cover": 1.0,
+   "ring": 23.534530639648438,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2020,
+   "inside": 29.276283264160156,
+   "inside_cover": 1.0,
+   "ring": 26.33910369873047,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2021,
+   "inside": 31.713825225830078,
+   "inside_cover": 1.0,
+   "ring": 27.748228073120117,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2022,
+   "inside": 25.728588104248047,
+   "inside_cover": 1.0,
+   "ring": 24.90846061706543,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2023,
+   "inside": 24.82993507385254,
+   "inside_cover": 1.0,
+   "ring": 24.621862411499023,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2024,
+   "inside": 20.29522705078125,
+   "inside_cover": 1.0,
+   "ring": 19.70339584350586,
+   "ring_cover": 1.0
+  }
+ ],
+ "green_trend_inside": {
+  "median_pct_per_decade": 0.8375350140056022,
+  "share_up": 0.3249206628876481,
+  "share_down": 0.08690223764072591
+ },
+ "green_trend_ring": {
+  "median_pct_per_decade": 0.9215686274509804,
+  "share_up": 0.3401434468616174,
+  "share_down": 0.11178245641121566
+ },
+ "years": [
+  1990,
+  2024
+ ],
+ "bare_series": [
+  {
+   "year": 1990,
+   "inside": 15.378640174865723,
+   "inside_cover": 1.0,
+   "ring": 20.73872184753418,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1991,
+   "inside": 15.125093460083008,
+   "inside_cover": 1.0,
+   "ring": 18.99022674560547,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1992,
+   "inside": 22.193601608276367,
+   "inside_cover": 1.0,
+   "ring": 28.160945892333984,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1993,
+   "inside": 18.77679443359375,
+   "inside_cover": 0.999,
+   "ring": 21.715131759643555,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1994,
+   "inside": 19.999521255493164,
+   "inside_cover": 1.0,
+   "ring": 27.013574600219727,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1995,
+   "inside": 14.567885398864746,
+   "inside_cover": 1.0,
+   "ring": 20.781240463256836,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1996,
+   "inside": 12.455414772033691,
+   "inside_cover": 1.0,
+   "ring": 18.069917678833008,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1997,
+   "inside": 13.394929885864258,
+   "inside_cover": 1.0,
+   "ring": 18.84783935546875,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1998,
+   "inside": 15.461295127868652,
+   "inside_cover": 1.0,
+   "ring": 22.995800018310547,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 1999,
+   "inside": 18.183090209960938,
+   "inside_cover": 0.998,
+   "ring": 23.711881637573242,
+   "ring_cover": 0.999
+  },
+  {
+   "year": 2000,
+   "inside": 16.58661651611328,
+   "inside_cover": 1.0,
+   "ring": 22.6096134185791,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2001,
+   "inside": null,
+   "inside_cover": 0.0,
+   "ring": null,
+   "ring_cover": 0.0
+  },
+  {
+   "year": 2002,
+   "inside": 19.8741512298584,
+   "inside_cover": 1.0,
+   "ring": 26.161130905151367,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2003,
+   "inside": 15.422661781311035,
+   "inside_cover": 1.0,
+   "ring": 20.89119529724121,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2004,
+   "inside": 18.066883087158203,
+   "inside_cover": 1.0,
+   "ring": 24.130456924438477,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2005,
+   "inside": 20.591285705566406,
+   "inside_cover": 1.0,
+   "ring": 27.579273223876953,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2006,
+   "inside": 16.465612411499023,
+   "inside_cover": 1.0,
+   "ring": 23.152238845825195,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2007,
+   "inside": 17.659908294677734,
+   "inside_cover": 1.0,
+   "ring": 25.379865646362305,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2008,
+   "inside": 12.151472091674805,
+   "inside_cover": 1.0,
+   "ring": 18.4963321685791,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2009,
+   "inside": 10.877001762390137,
+   "inside_cover": 1.0,
+   "ring": 17.74755096435547,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2010,
+   "inside": 17.060638427734375,
+   "inside_cover": 0.999,
+   "ring": 24.76869773864746,
+   "ring_cover": 0.998
+  },
+  {
+   "year": 2011,
+   "inside": 19.77219009399414,
+   "inside_cover": 0.997,
+   "ring": 27.320837020874023,
+   "ring_cover": 0.995
+  },
+  {
+   "year": 2012,
+   "inside": 15.171895027160645,
+   "inside_cover": 1.0,
+   "ring": 22.677021026611328,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2013,
+   "inside": 19.8478946685791,
+   "inside_cover": 1.0,
+   "ring": 27.956878662109375,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2014,
+   "inside": 18.69850730895996,
+   "inside_cover": 1.0,
+   "ring": 25.71506690979004,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2015,
+   "inside": 19.56313133239746,
+   "inside_cover": 1.0,
+   "ring": 27.850433349609375,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2016,
+   "inside": 19.078720092773438,
+   "inside_cover": 1.0,
+   "ring": 27.21485137939453,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2017,
+   "inside": 16.476123809814453,
+   "inside_cover": 1.0,
+   "ring": 23.642797470092773,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2018,
+   "inside": 19.594789505004883,
+   "inside_cover": 1.0,
+   "ring": 27.129865646362305,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2019,
+   "inside": 19.434890747070312,
+   "inside_cover": 1.0,
+   "ring": 27.42879295349121,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2020,
+   "inside": 16.27469253540039,
+   "inside_cover": 1.0,
+   "ring": 24.01295280456543,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2021,
+   "inside": 14.59559154510498,
+   "inside_cover": 1.0,
+   "ring": 23.10254669189453,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2022,
+   "inside": 17.67156219482422,
+   "inside_cover": 1.0,
+   "ring": 23.324443817138672,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2023,
+   "inside": 20.252525329589844,
+   "inside_cover": 1.0,
+   "ring": 23.814565658569336,
+   "ring_cover": 1.0
+  },
+  {
+   "year": 2024,
+   "inside": 23.901159286499023,
+   "inside_cover": 1.0,
+   "ring": 25.756155014038086,
+   "ring_cover": 1.0
+  }
+ ],
+ "bare_trend_inside": {
+  "median_pct_per_decade": 0.5852480852480852,
+  "share_up": 0.2508136230985927,
+  "share_down": 0.09577159012432687
+ },
+ "bare_trend_ring": {
+  "median_pct_per_decade": 0.6963036963036963,
+  "share_up": 0.3186264176190038,
+  "share_down": 0.12869639918092574
+ },
+ "built_km2": {
+  "1990": {
+   "inside_km2": 29.809943,
+   "ring_km2": 169.067502
+  },
+  "2000": {
+   "inside_km2": 42.380718,
+   "ring_km2": 225.05304
+  },
+  "2010": {
+   "inside_km2": 52.59586,
+   "ring_km2": 256.022468
+  },
+  "2020": {
+   "inside_km2": 70.867275,
+   "ring_km2": 295.413718
+  },
+  "2030": {
+   "inside_km2": 80.385989,
+   "ring_km2": 309.40912
+  }
+ }
+}

@@ -101,3 +101,27 @@ def test_score_reranks_groups_to_top_third():
         assert out[f"score_{g}"].min() == 0 and out[f"score_{g}"].max() == 1
         assert (out[f"score_{g}"] >= 0.67).mean() == pytest.approx(0.33, abs=0.01)
     assert set(out.pressure_type) <= set(LABELS.values())
+
+
+def test_pixel_trend_matches_ols_and_skips_short_records():
+    from parkpulse import pilots as P
+    years = np.arange(1990, 2025)
+    stack = np.zeros((years.size, 2, 2), "float32")
+    stack[:, 0, 0] = 10 + 0.5 * (years - 1990)          # +5 per decade
+    stack[:, 0, 1] = 40 - 0.2 * (years - 1990)
+    stack[:, 1, 0] = np.nan                              # never observed
+    stack[:20, 1, 1] = np.nan                            # 15 valid years, flat
+    slope, n = P.pixel_trend(years, stack)
+    assert slope[0, 0] == pytest.approx(0.5) and slope[0, 1] == pytest.approx(-0.2)
+    assert np.isnan(slope[1, 0]) and n[1, 1] == 15 and slope[1, 1] == pytest.approx(0)
+
+
+def test_series_drops_years_with_poor_coverage():
+    from parkpulse import pilots as P
+    years = np.array([2000, 2001])
+    stack = np.full((2, 2, 2), 50, "float32")
+    stack[1, :, :1] = np.nan        # half the pixels missing in 2001
+    inside = np.ones((2, 2), bool)
+    ring = np.zeros((2, 2), bool)
+    s = P.series(years, stack, inside, ring, min_cover=0.6)
+    assert s[0]["inside"] == 50 and s[1]["inside"] is None and s[1]["inside_cover"] == 0.5

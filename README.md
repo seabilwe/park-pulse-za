@@ -31,7 +31,26 @@ Each indicator is ranked among all units. The ranks in a group are averaged, and
 * **Climate pressure dominates the interior.** The Kalahari, the Karoo, the Free State and North West rank highest, with the fastest warming and the fastest-rising water deficit.
 * **The three pilot biosphere reserves differ:** Magaliesberg is *people and climate*, Kogelberg *mainly people* (its climate pressure comes as drying, not heat), and Kruger to Canyons *lower pressure*, though over 1.3 million people live inside it.
 
-These are national screening results at 1 km (people, built-up) and 4–18 km (climate). The next phase looks at the three pilot biosphere reserves in detail with Landsat and Sentinel-2 time series from Digital Earth Africa and a land-change projection.
+These are national screening results at 1 km (people, built-up) and 4–18 km (climate).
+
+## Pilot biosphere reserves, 1990–2024
+
+The three pilots are looked at in detail with 35 years of Landsat from Digital Earth Africa (annual fractional cover and water observations, 60–120 m) and GHSL built-up land at 100 m from 1990 to 2030. Each pixel gets a straight-line trend; permanent water and sea are left out.
+
+| | Magaliesberg | Kruger to Canyons | Kogelberg |
+|---|---|---|---|
+| Built-up land inside, 1990 → 2020 | 30 → 71 km² (+138%) | 150 → 232 km² (+55%) | 3.5 → 7.4 km² (+111%) |
+| Built-up inside by 2030 (GHSL projection) | 80 km² | 248 km² | 8.4 km² |
+| Green cover, median trend inside | +0.9 points per decade | +0.5 | +0.2 |
+| Share of land clearly greener / browner | 33% / 9% | 23% / 7% | 24% / 20% |
+| Bare ground, share of land clearly up / down | | 37% / 5% | |
+
+* **Magaliesberg:** the city grows into the ring and the reserve; green cover follows the rain.
+* **Kruger to Canyons:** bare ground spread on over a third of the reserve, a signal of grazing, fuelwood or drought pressure to check on the ground with the people who use the land.
+* **Kogelberg:** fynbos burns and regrows, so green cover is a patchwork of fire ages; the coastal towns doubled their footprint, and all ten climate models agree it gets drier.
+
+"Clearly" means a trend of more than 2 percentage points per decade. Fractional cover is a model too: green trends in savanna can mean woody thickening, not recovery.
+
 
 ## Run it
 
@@ -43,6 +62,9 @@ python scripts/fetch_inputs.py
 # 3. The model and the national map:
 python scripts/run_model.py
 python scripts/national_map.py
+# 4. The pilots (Digital Earth Africa and GHSL, read straight from the cloud; about 300 MB kept) and the web export:
+python scripts/fetch_pilots.py
+python scripts/web_export.py
 python -m pytest -q
 ```
 
@@ -62,6 +84,6 @@ Outputs go to `data/outputs/`: a GeoPackage of units with every indicator, the i
 
 ## Data and credits
 
-DFFE South African Protected Areas Database and Conservation Areas Database (2026 Q2); European Commission JRC Global Human Settlement Layer (GHS-POP and GHS-BUILT-S, R2023A); TerraClimate (Abatzoglou et al. 2018, Climatology Lab); WorldClim 2.1 and CMIP6 downscaled projections (Fick & Hijmans 2017); Natural Earth. DFFE data are not redistributed here: download them from DFFE.
+DFFE South African Protected Areas Database and Conservation Areas Database (2026 Q2); European Commission JRC Global Human Settlement Layer (GHS-POP and GHS-BUILT-S, R2023A); TerraClimate (Abatzoglou et al. 2018, Climatology Lab); WorldClim 2.1 and CMIP6 downscaled projections (Fick & Hijmans 2017); Digital Earth Africa Landsat fractional cover and water observations (annual summaries); Natural Earth. DFFE data are not redistributed here: download them from DFFE.
 
 Built by Seabilwe Tilodi as a personal project with open data, not affiliated with or endorsed by any organisation whose data are used. Licence: MIT.

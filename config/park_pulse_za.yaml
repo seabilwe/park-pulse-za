@@ -46,3 +46,12 @@ types:
   human: "Mainly people"
   climate: "Mainly climate"
   lower: "Lower pressure"
+
+# Pilot biosphere reserves for the detailed look (scripts/fetch_pilots.py)
+pilots:
+  years: [1990, 2024]       # Digital Earth Africa annual summaries (Landsat)
+  built_epochs: [1990, 2000, 2010, 2020, 2030]   # GHSL; 2030 is JRC's projection
+  sites:
+    magaliesberg: {name: Magaliesberg Biosphere Reserve, res_m: 60}
+    kruger-to-canyons: {name: Kruger to Canyons Biosphere Reserve, res_m: 120}
+    kogelberg: {name: Kogelberg Biosphere Reserve, res_m: 60}
