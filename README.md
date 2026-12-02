@@ -51,6 +51,8 @@ The three pilots are looked at in detail with 35 years of Landsat from Digital E
 
 "Clearly" means a trend of more than 2 percentage points per decade. Fractional cover is a model too: green trends in savanna can mean woody thickening, not recovery.
 
+Read the results as a story map: https://seabilwe.github.io/model-park-pulse.html
+
 
 ## Run it
 
